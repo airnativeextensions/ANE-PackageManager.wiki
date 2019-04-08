@@ -12,6 +12,7 @@ Setup the Extension
 Usage
 
 1. [[Package Removed|u.Package Events#package-removed]]
+2. [[Installing Applications|u.Installing Apps]]
 
 
 ---
