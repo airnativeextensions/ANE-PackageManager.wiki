@@ -13,6 +13,7 @@ Usage
 
 1. [[Package Removed|u.Package Events#package-removed]]
 2. [[Installing Applications|u.Installing Apps]]
+3. [[Installed Application Information|u.Installed Application Info]]
 
 
 ---
